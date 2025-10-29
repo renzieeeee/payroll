@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-M">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payroll Input</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>WEB PAYROLL PROGRAM</h1>
+        </header>
+        <main>
+            <form id="payroll-form">
+                <div class="form-group">
+                    <label for="empId">Employee ID:</label>
+                    <input type="text" id="empId" required>
+                </div>
+                <div class="form-group">
+                    <label for="empName">Employee Name:</label>
+                    <input type="text" id="empName" required>
+                </div>
+                <div class="form-group">
+                    <label for="position">Position:</label>
+                    <input type="text" id="position" required>
+                </div>
+                <div class="form-group">
+                    <label for="rate">Rate per Day:</label>
+                    <input type="number" id="rate" step="0.01" min="0" required>
+                </div>
+                <div class="form-group">
+                    <label for="days">Days Worked:</label>
+                    <input type="number" id="days" step="1" min="0" required>
+                </div>
+                <button type="submit" class="btn">Calculate</button>
+            </form>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

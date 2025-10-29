@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-M">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payroll Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Payroll Summary</h1>
+        </header>
+        <main id="display-container">
+            <h3>Employee Details</h3>
+            <p><strong>ID:</strong> <span id="out-id"></span></p>
+            <p><strong>Name:</strong> <span id="out-name"></span></p>
+            <p><strong>Position:</strong> <span id="out-position"></span></p>
+            <p><strong>Rate per Day:</strong> ₱<span id="out-rate"></span></p>
+            <p><strong>Days Worked:</strong> <span id="out-days"></span></p>
+
+            <h3>Computation</h3>
+            <p><strong>Gross Pay:</strong> ₱<span id="out-gross"></span></p>
+            
+            <h3>Deductions</h3>
+            <ul class="deductions">
+                <li><strong>SSS (5%):</strong> ₱<span id="out-sss"></span></li>
+                <li><strong>Pag-ibig (3%):</strong> ₱<span id="out-pagibig"></span></li>
+                <li><strong>Philhealth (2%):</strong> ₱<span id="out-philhealth"></span></li>
+                <li><strong>Tax (5%):</strong> ₱<span id="out-tax"></span></li>
+            </ul>
+            
+            <hr>
+            
+            <p><strong>Total Deduction:</strong> ₱<span id="out-total-deduction"></span></p>
+            
+            <h2 class="net-pay">Net Pay: ₱<span id="out-net"></span></h2>
+
+            <a href="index.html" class="btn">Calculate New</a>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
